@@ -1,6 +1,25 @@
 <p align="center"><img src="docs/kirpi.png" alt="Kirpi" width="160"></p>
 
-# Kirpi — Güvenli Tarama
+<h1 align="center">Kirpi — Güvenli Tarama</h1>
+
+<p align="center">
+  <a href="https://github.com/metehandghn/kirpi-guvenli-tarama/releases/latest"><img src="https://img.shields.io/github/v/release/metehandghn/kirpi-guvenli-tarama?label=s%C3%BCr%C3%BCm&style=flat-square" alt="Sürüm"></a>
+  <a href="https://github.com/metehandghn/kirpi-guvenli-tarama/releases"><img src="https://img.shields.io/github/downloads/metehandghn/kirpi-guvenli-tarama/total?label=indirme&style=flat-square&color=2ea44f" alt="İndirme"></a>
+  <img src="https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3">
+  <img src="https://img.shields.io/badge/Chrome%20%7C%20Edge-destekleniyor-0078D7?style=flat-square" alt="Chrome | Edge">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/metehandghn/kirpi-guvenli-tarama?label=lisans&style=flat-square" alt="Lisans"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/metehandghn/kirpi-guvenli-tarama/releases/latest"><img src="https://img.shields.io/badge/%C4%B0ND%C4%B0R-Chrome%20%2F%20Edge-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="İndir"></a>
+</p>
+
+<p align="center">
+  <a href="README.en.md"><img src="https://img.shields.io/badge/LANGUAGE-ENGLISH-0078D7?style=flat-square" alt="English"></a>
+  <a href="README.md"><img src="https://img.shields.io/badge/D%C4%B0L-T%C3%9CRK%C3%87E-E30A17?style=flat-square" alt="Türkçe"></a>
+</p>
+
+---
 
 Türkiye'deki kullanıcılar için yazılmış, açık kaynaklı bir **Chrome / Edge güvenlik eklentisi**. Zararlı sitelere girişi, izinsiz yönlendirmeleri, gizli dosya indirmelerini, tarayıcıda kripto madenciliğini ve **sahte e-Devlet, banka ve kargo sayfalarını** engeller.
 
